@@ -97,6 +97,16 @@ class MetricsTests(unittest.TestCase):
         self.obs['attribution_scope_verified'] = True
         self.assertEqual(self.result()['descriptive_rates_percent']['signups_per_attributed_session'], 10)
 
+    def test_malformed_shapes_raise_clear_validation_errors(self):
+        for data in (None, [], {'schema': 1, 'observations': [None]}):
+            with self.subTest(data=data), self.assertRaises(ValueError):
+                METRICS.analyze(data)
+        for field, value in (('id', []), ('id', '  '), ('metric_definitions', [])):
+            self.setUp()
+            self.obs[field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                self.result()
+
     def test_cli_hashes_and_refuses_overwrite(self):
         with tempfile.TemporaryDirectory() as tmp:
             source = Path(tmp) / 'input.json'

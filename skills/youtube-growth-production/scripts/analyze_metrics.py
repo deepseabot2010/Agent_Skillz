@@ -25,13 +25,15 @@ def iso_time(value, field):
 
 
 def analyze(data):
-    if data.get('schema') != 1 or not isinstance(data.get('observations'), list):
+    if not isinstance(data, dict) or data.get('schema') != 1 or not isinstance(data.get('observations'), list):
         raise ValueError('Expected schema1 and an observations list.')
     results = []
     seen = set()
     for item in data['observations']:
+        if not isinstance(item, dict):
+            raise ValueError('Each observation must be an object.')
         ident = item.get('id')
-        if not ident or ident in seen:
+        if not isinstance(ident, str) or not ident.strip() or ident in seen:
             raise ValueError('Each observation needs a distinct nonempty id.')
         seen.add(ident)
         for field in ('source', 'observed_at', 'traffic_source'):
@@ -46,6 +48,9 @@ def analyze(data):
                 raise ValueError('%s: period_end precedes period_start' % ident)
         elif item['reporting_state'] == 'processed' or start or end or not item.get('period_label'):
             raise ValueError('%s: exact period required for processed rates; other states need a period_label when dates are unknown' % ident)
+        definitions = item.get('metric_definitions', {})
+        if not isinstance(definitions, dict):
+            raise ValueError('%s: metric_definitions must be an object' % ident)
         metrics = item.get('metrics')
         if not isinstance(metrics, dict):
             raise ValueError('%s: metrics must be an object' % ident)
