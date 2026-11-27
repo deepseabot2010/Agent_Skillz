@@ -1,0 +1,101 @@
+{
+  "schema": 1,
+  "channel": null,
+  "observed_at": null,
+  "access_and_coverage": null,
+  "items": [
+    {
+      "area": "positioning",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "banner_and_profile",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "description_and_links",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "trailer_and_spotlight",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "playlists_and_order",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "approved_thumbnails",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "accessibility",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "privacy_rights_disclosure",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "feature_access",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    },
+    {
+      "area": "analytics_and_attribution",
+      "state": null,
+      "evidence": [],
+      "finding": null,
+      "recommended_action": null,
+      "priority": null,
+      "authority_needed": null
+    }
+  ],
+  "completed": [],
+  "recommendations": [],
+  "owner_decisions": []
+}

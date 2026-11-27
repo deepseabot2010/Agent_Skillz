@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "channel_id": null,
+  "video_id": null,
+  "owner_instruction": null,
+  "authorized_action": null,
+  "asset_hashes": {},
+  "metadata": {},
+  "privacy_rights_and_disclosure": null,
+  "visibility_before": null,
+  "visibility_intended": null,
+  "visibility_readback": null,
+  "state": "planned",
+  "provider_object_id": null,
+  "attempts": [],
+  "verification_evidence": [],
+  "reconciliation_if_unknown": null,
+  "finished_at": null
+}

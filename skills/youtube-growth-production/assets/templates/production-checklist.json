@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "video_path": null,
+  "video_sha256": null,
+  "source_preservation": [],
+  "quality_spec": null,
+  "technical_report": null,
+  "creative_assessment": null,
+  "posting_kit": null,
+  "checks": [
+    {
+      "area": "first_frame_and_hook",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "promise_payoff",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "chapter_and_scene_continuity",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "face_expression_and_framing",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "color_lighting",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "copy_contrast_small_size",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "character_identity_and_motion_if_used",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "caption_text_timing",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "actual_audio_listening",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "thumbnail_full_size_and_small",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "privacy_and_rights",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "platform_ai_disclosure",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "cta_destination",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    },
+    {
+      "area": "ending",
+      "status": "unassessed",
+      "time_ranges": [],
+      "evidence": [],
+      "finding": null
+    }
+  ],
+  "review_coverage": null,
+  "limitations": []
+}

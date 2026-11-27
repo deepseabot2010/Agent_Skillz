@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "decision": null,
+  "viewer_job": null,
+  "research_window": {
+    "recent_start": null,
+    "recent_end": null,
+    "baseline": null
+  },
+  "selection_rationale": null,
+  "observations": [],
+  "inferences": [],
+  "applicable_experiments": [],
+  "blocked_sources": [],
+  "freshness_and_recheck": []
+}

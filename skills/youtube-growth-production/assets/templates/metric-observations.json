@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "observations": [
+    {
+      "id": null,
+      "observed_at": null,
+      "period_start": null,
+      "period_end": null,
+      "format": null,
+      "traffic_source": null,
+      "source": null,
+      "reporting_state": "unavailable",
+      "scope_consistent": false,
+      "attribution_scope_verified": false,
+      "metric_definitions": {},
+      "metrics": {
+        "thumbnail_impressions": null,
+        "thumbnail_clicks": null,
+        "views": null,
+        "engaged_views": null,
+        "watch_time_hours": null,
+        "subscriber_gains": null,
+        "end_screen_impressions": null,
+        "end_screen_clicks": null,
+        "attributed_site_sessions": null,
+        "attributed_signups": null
+      },
+      "period_label": null
+    }
+  ]
+}

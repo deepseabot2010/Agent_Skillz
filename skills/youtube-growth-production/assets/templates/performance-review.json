@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "observed_at": null,
+  "actual_report_window": null,
+  "requested_window": null,
+  "video_age_and_cohort": null,
+  "raw_evidence": [],
+  "metrics_definition_changes": [],
+  "data_quality_and_missing": [],
+  "observations": [],
+  "interpretations": [],
+  "attribution_status": null,
+  "experiments_reviewed": [],
+  "completed": [],
+  "recommendations": [],
+  "owner_decisions": [],
+  "next_review_condition": null
+}

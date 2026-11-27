@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "observations": [
+    {
+      "id": "synthetic-video-a",
+      "source": "synthetic fixture, not real analytics",
+      "observed_at": "2026-11-26T12:00:00Z",
+      "period_start": "2026-11-01",
+      "period_end": "2026-11-07",
+      "requested_period_start": "2026-11-01",
+      "requested_period_end": "2026-11-08",
+      "period_label": "First seven days",
+      "format": "long_form",
+      "traffic_source": "browse",
+      "reporting_state": "processed",
+      "scope_consistent": true,
+      "attribution_scope_verified": false,
+      "surface_or_export": "synthetic normalized fixture",
+      "filters": {
+        "video": "example-a"
+      },
+      "video_age_hours": 168,
+      "metric_definitions": {
+        "thumbnail_clicks": "matching eligible thumbnail clicks, synthetic",
+        "thumbnail_impressions": "matching registered exposures, synthetic",
+        "end_screen_clicks": "matching element clicks",
+        "end_screen_impressions": "matching element impressions",
+        "attributed_signups": "verified signup events",
+        "attributed_site_sessions": "attributed sessions"
+      },
+      "metrics": {
+        "thumbnail_impressions": 1000,
+        "thumbnail_clicks": 50,
+        "views": 1500,
+        "end_screen_impressions": 100,
+        "end_screen_clicks": 10,
+        "attributed_site_sessions": 20,
+        "attributed_signups": 2
+      }
+    }
+  ]
+}

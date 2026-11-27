@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "synthetic_example": true,
+  "brand": "Example Workshop",
+  "channel_url": null,
+  "channel_id": null,
+  "audience": "Beginners learning small household repairs",
+  "language": "en",
+  "goal": "Help viewers complete one repair safely",
+  "tone": [
+    "clear",
+    "patient"
+  ],
+  "claim_sources": [],
+  "approved_assets": [],
+  "rights_and_likeness_permissions": [],
+  "formats": [
+    "long_form",
+    "short"
+  ],
+  "capacity": null,
+  "primary_destination": null,
+  "accessibility_needs": [
+    "reviewed captions",
+    "legible demonstration labels"
+  ],
+  "providers": {},
+  "authorized_budget": null,
+  "feature_access_observations": [],
+  "publication_authority": null
+}

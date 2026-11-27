@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Growth & Production"
+  short_description: "Research, package and improve YouTube content"
+  default_prompt: "Use $youtube-growth-production to plan an evidence-based video with a truthful title, hook, thumbnail and CTA."

@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "title_working": null,
+  "intended_viewer": null,
+  "question": null,
+  "viewer_promise": null,
+  "strategic_objective": null,
+  "claim_evidence": [],
+  "release_status_checks": [],
+  "format": null,
+  "proposed_duration_seconds": null,
+  "format_duration_rationale": null,
+  "title_options": [],
+  "hook_options": [],
+  "selected_option_and_reason": null,
+  "thumbnail": {
+    "concept": null,
+    "approved_asset_to_preserve": null,
+    "expression_and_overlay_review": null
+  },
+  "outline": [],
+  "supporting_visuals": [],
+  "narration": null,
+  "screen_copy": [],
+  "production_directions": [],
+  "primary_cta": null,
+  "verified_destination": null,
+  "related_video_or_playlist": null,
+  "production_effort": null,
+  "success_metric": null,
+  "hypothesis": null,
+  "measurement_and_sample_plan": null,
+  "content_gate_paths": {
+    "production_plan": null,
+    "content_review": null
+  }
+}
