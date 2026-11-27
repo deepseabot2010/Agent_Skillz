@@ -16,10 +16,12 @@ Clone into a new directory, review the files, then link the skill into your pers
 git clone https://github.com/deepseabot2010/Agent_Skillz.git
 cd Agent_Skillz
 mkdir -p "$HOME/.agents/skills"
-ln -s "$PWD/skills/youtube-growth-production" "$HOME/.agents/skills/youtube-growth-production"
+test ! -e "$HOME/.agents/skills/youtube-growth-production" && \
+  test ! -L "$HOME/.agents/skills/youtube-growth-production" && \
+  ln -s "$PWD/skills/youtube-growth-production" "$HOME/.agents/skills/youtube-growth-production"
 ```
 
-The link command refuses an existing destination: inspect it instead of overwriting another installation. Current Codex supports [user and repository skill folders and symlinks](https://learn.chatgpt.com/docs/build-skills). For one project only, create the same link under that project's `.agents/skills` instead. Older installations may use a host-configured skill directory; follow that host's instructions. Restart/refresh Codex if discovery has not updated. Do not install the same skill twice.
+The guard checks refuse an existing destination (including a broken symlink): inspect it instead of overwriting another installation. Current Codex supports [user and repository skill folders and symlinks](https://learn.chatgpt.com/docs/build-skills). For one project only, create the same link under that project's `.agents/skills` instead. Older installations may use a host-configured skill directory; follow that host's instructions. Restart/refresh Codex if discovery has not updated. Do not install the same skill twice.
 
 Alternatively ask your installed `$skill-installer`: “Install `skills/youtube-growth-production` from `https://github.com/deepseabot2010/Agent_Skillz`.” Use that installer's update/removal workflow for copied installations. Other agents may read SKILL.md and its relative resources manually; automatic discovery and agents/openai.yaml are host-specific and are only documented/tested here for Codex. No universal installer is claimed.
 
