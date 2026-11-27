@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "version": "1.1.0",
+  "skills": [
+    {
+      "id": "youtube-growth-production",
+      "title": "YouTube Growth & Production",
+      "version": "1.1.0",
+      "description": "Research, plan, package and improve YouTube content with evidence and scoped analytics.",
+      "path": "skills/youtube-growth-production",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "helpers": "Python 3.10+ standard library",
+        "research": "Current web access when platform facts matter"
+      }
+    }
+  ]
+}

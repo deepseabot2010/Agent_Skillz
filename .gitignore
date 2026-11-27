@@ -11,3 +11,8 @@ private/
 runs/
 *.pem
 *.key
+.agents/skills/
+.claude/skills/
+.grok/skills/
+exports/
+.agent-skillz-backups/

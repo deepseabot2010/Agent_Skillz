@@ -11,6 +11,8 @@ Optimize for useful viewing, trust, returning viewers, and the user's stated out
 
 Identify the mode: research, channel audit, video brief, production/packaging, authorized channel change, or performance review. Scale the work to the request. Use the user's brand/channel context; [channel-context.md](references/channel-context.md) explains what to capture. Ask only for missing information that affects the work. Do not invent identity, feature access, analytics, preferences, production capacity, or rights.
 
+These instructions apply to any channel or brand and any capable agent host. The human title is **YouTube Growth & Production**; invocation syntax and discovery belong to the host. Optional agents/openai.yaml is UI metadata, not a runtime dependency.
+
 Discover available capabilities. Browsing current primary sources supports research; private analytics need an authorized export or read-only account access. The skill works without a YouTube connector, paid service, or other production skill. If access is missing, finish useful preparation and state the limitation. For substantial work, run `python3 scripts/new_run.py --out <new-run-directory>` from this skill folder. Store filled templates and raw evidence outside this public library.
 
 Read only the relevant reference:

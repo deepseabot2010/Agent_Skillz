@@ -1,55 +1,92 @@
 # Agent Skillz
 
-A small, public, owner-maintained library of reusable agent skills by [deepseabot2010](https://github.com/deepseabot2010). Read, clone, adapt and share under [MIT](LICENSE). This repository contains one generic skill; no personal channel data or private production assets are included.
+An owner-maintained library of reusable AI agent skills by [deepseabot2010](https://github.com/deepseabot2010). Skills use portable Markdown instructions and supporting files, with no fixed channel, company, audience, character, voice, production provider or agent vendor. Read, adapt and share under [MIT](LICENSE).
 
-| Skill | Use it for |
-| --- | --- |
-| [youtube-growth-production](skills/youtube-growth-production/SKILL.md) | Evidence-based channel strategy, research, truthful packaging, production/accessibility review, publishing preparation and scoped analytics |
+The library supports many independently installable skills under `skills/<skill-id>/`. The catalog currently starts with:
 
-## Install in Codex
+| Skill | Use it for | Requirements |
+| --- | --- | --- |
+| [YouTube Growth & Production](skills/youtube-growth-production/SKILL.md) | Channel strategy, audience research, truthful titles/hooks/thumbnails, production/accessibility review, release preparation and scoped analytics | Markdown-capable agent; web access for current research; optional Python helpers |
 
-Requires Git for cloning; Python 3.10+ only for optional helpers and local validation. Research needs current web access; private analytics or channel writes need your own authorized access. No API keys, paid provider, other skills or Python packages are required by the shipped runtime.
+[Machine-readable catalog](catalog.json) · [Platform setup details](docs/PLATFORMS.md) · [AI agent setup guide](docs/AGENT_SETUP.md) · [Add a skill](docs/ADDING_SKILLS.md)
 
-Clone into a new directory, review the files, then link the skill into your personal Codex skill directory:
+## For people: setup from start to finish
+
+1. Install Git and Python 3.10+ if you want the setup script/helpers. The Python code uses only the standard library. Your agent platform must already be installed and authenticated; this library does not create accounts or supply model access. Alternatively download/extract the source ZIP from [Releases](https://github.com/deepseabot2010/Agent_Skillz/releases) and manually copy the selected complete skill folder as described in the platform guide.
+2. Clone into a new directory, inspect the instructions and scripts, and run the checks below. Windows users can substitute `py -3` for `python3` when that is their Python launcher.
 
 ```sh
 git clone https://github.com/deepseabot2010/Agent_Skillz.git
 cd Agent_Skillz
-mkdir -p "$HOME/.agents/skills"
-test ! -e "$HOME/.agents/skills/youtube-growth-production" && \
-  test ! -L "$HOME/.agents/skills/youtube-growth-production" && \
-  ln -s "$PWD/skills/youtube-growth-production" "$HOME/.agents/skills/youtube-growth-production"
+python3 scripts/validate_library.py
+python3 -m unittest discover -s tests -v
+python3 scripts/manage_skills.py list
 ```
 
-The guard checks refuse an existing destination (including a broken symlink): inspect it instead of overwriting another installation. Current Codex supports [user and repository skill folders and symlinks](https://learn.chatgpt.com/docs/build-skills). For one project only, create the same link under that project's `.agents/skills` instead. Older installations may use a host-configured skill directory; follow that host's instructions. Restart/refresh Codex if discovery has not updated. Do not install the same skill twice.
+3. Choose your host and install only the skills you want. Commands run from the repository root. Each command copies the whole selected skill, its resources and license notices; it refuses an existing installation.
 
-Alternatively ask your installed `$skill-installer`: “Install `skills/youtube-growth-production` from `https://github.com/deepseabot2010/Agent_Skillz`.” Use that installer's update/removal workflow for copied installations. Other agents may read SKILL.md and its relative resources manually; automatic discovery and agents/openai.yaml are host-specific and are only documented/tested here for Codex. No universal installer is claimed.
+| Host | Install one skill for your user account | Load/use |
+| --- | --- | --- |
+| Claude Code | `python3 scripts/manage_skills.py install --platform claude-code --skill youtube-growth-production` | `/youtube-growth-production`, or ask for the task naturally |
+| Codex | `python3 scripts/manage_skills.py install --platform codex --skill youtube-growth-production` | `$youtube-growth-production`, or ask for the task naturally |
+| Grok Build CLI | `python3 scripts/manage_skills.py install --platform grok-build --skill youtube-growth-production` | `/youtube-growth-production`, or ask for the task naturally |
+| Grok Bot | Follow the [Grok Bot instructions](docs/PLATFORMS.md#grok-bot) with the complete skill folder | Ask the Bot to use the saved skill by name |
+| Other AI agents or custom runtimes | `python3 scripts/manage_skills.py install --platform portable --dest ./exports --skill youtube-growth-production` | Register the exported folder with the host, or explicitly load SKILL.md and relevant relative resources |
 
-## Use
+Use `--dry-run` to preview paths without writing. For one project, add `--scope project --project-dir /path/to/project` to a native-host command. Repeat `--skill <id>` for several skills, or explicitly use `--all` for every skill currently in the catalog. Nothing is installed by merely cloning. Host paths, manual setup and compatibility limits are in [PLATFORMS.md](docs/PLATFORMS.md).
+
+4. Refresh/restart the host if needed, confirm that the selected skill appears, and run a draft-only smoke test:
 
 ```text
-Use $youtube-growth-production to audit my cooking channel from these links and prioritize three improvements. Do not change the account.
-Use $youtube-growth-production to brief a bicycle-repair tutorial with title, hook, thumbnail and one CTA. Do not publish.
-Use $youtube-growth-production to interpret this Studio export by format, traffic source and video age, and propose one experiment.
+Use YouTube Growth & Production to plan a four-minute tutorial for my channel.
+Give title, opening, thumbnail and one CTA option, plus an accessibility checklist.
+Use the channel context I provide; identify missing evidence. Do not publish or spend money.
 ```
 
-Provide your channel/brand context when relevant. Copy [the synthetic example config](skills/youtube-growth-production/assets/channel-context.example.json) to a private working directory; no credentials belong in it. Helpers run from the skill directory:
+Provide your actual channel, audience, goals, approved assets, capacity and available analytics when relevant. Copy [channel-context.example.json](skills/youtube-growth-production/assets/channel-context.example.json) into your private work folder and replace the synthetic example values; there is no preset brand. No credentials belong in it. The skill remains useful for drafts without account access, Python or media tools; disclose any research/review limitations.
+
+5. If using the optional helpers, run these from the installed skill folder, using fresh private output paths:
 
 ```sh
 python3 scripts/new_run.py --out /path/to/new-private-run
 python3 scripts/analyze_metrics.py /path/to/filled-observations.json --out /path/to/new-analysis.json
 ```
 
-Use new paths: helpers refuse overwrite. Templates are blank working records, not sample analytics. See [metrics guidance](skills/youtube-growth-production/references/analytics-experiments.md). Outputs retain provenance and may contain local paths; keep them out of public commits.
+Templates are blank working records, not analytics. See [metrics guidance](skills/youtube-growth-production/references/analytics-experiments.md). Outputs retain provenance and may contain local paths; keep them outside this public library.
 
-## Update and uninstall
+## For AI agents: authorized setup
 
-For the symlink installation, run `git pull --ff-only` in your clone, review changes and run `python3 scripts/validate_library.py` and `python3 -m unittest discover -s tests -v`. A pull conflict is a reason to inspect local changes, not force-reset. To pin a version, inspect a release/commit and check it out in your clone. No automatic background updater is installed.
+Read [AGENTS.md](AGENTS.md) and follow [docs/AGENT_SETUP.md](docs/AGENT_SETUP.md). A person can give any capable agent this request:
 
-To uninstall the symlink, first confirm `test -L "$HOME/.agents/skills/youtube-growth-production"`, then run `unlink "$HOME/.agents/skills/youtube-growth-production"`. Remove a project link at its actual path if that was your choice. Your clone and private run outputs remain available. Do not recursively delete a directory you have not identified.
+```text
+Set up selected skills from https://github.com/deepseabot2010/Agent_Skillz for my agent platform.
+Read README.md, AGENTS.md and docs/AGENT_SETUP.md first. Inspect the catalog and scripts.
+Determine the host, skill selection and user/project scope from my request or ask if missing.
+Preview the destination, install the selected skills, verify resources and a draft-only smoke test,
+and report the version, installed paths, actual coverage, update and removal commands.
+Preserve existing installs and private data. Do not buy services, change permissions,
+create routines, publish content or contact anyone as part of setup.
+```
 
-## Limits and maintenance
+An agent needs file/terminal access for scripted setup. A chat-only host can use uploaded/readable instructions, but cannot truthfully claim to have installed files or run helpers. No special Codex installer is required.
 
-No guaranteed growth, rankings, statistically meaningful winner from sparse data, or autonomous publishing. Current YouTube policy/specs and account eligibility must be verified when used. Analysis helpers validate normalized input; they do not independently prove source authenticity, scope or attribution. Review coverage must name missing visual/audio modalities. Live releases, private-content republication, communications and paid actions need applicable explicit authority.
+## Update and remove
 
-Only the owner maintains upstream. GitHub access settings enforce write access; CODEOWNERS and [CONTRIBUTING.md](CONTRIBUTING.md) document policy, not permissions. Public readers can clone/copy and may fork; a public license permits reuse but gives no upstream push/merge/admin rights. See [maintenance guidance](docs/MAINTAINING.md), [security policy](SECURITY.md) and [changelog](CHANGELOG.md).
+Run `git pull --ff-only` in your clone, review changes, then validate/test again. For a copy created by the setup script, use the same platform, selection and scope with `update` instead of `install`:
+
+```sh
+python3 scripts/manage_skills.py update --platform claude-code --skill youtube-growth-production
+python3 scripts/manage_skills.py uninstall --platform claude-code --skill youtube-growth-production
+```
+
+Change the host flag to match your install. Portable exports must repeat their actual `--dest`; project installs must repeat their project scope/path. Updates and removal accept only unchanged managed copies. Local edits, extra files, unmanaged directories and symlinks are preserved and cause a refusal. Updates/removal move the previous copy to the reported backup folder outside the discovery root; inspect it before manual cleanup. A failed multi-skill operation reports an error; inspect receipts/destinations before retrying. Future catalog additions are not installed by an update unless selected.
+
+Earlier symlink/manual installs are unmanaged: inspect the destination, preserve custom edits, then unlink only a confirmed symlink or move the old folder out of discovery before installing a managed copy. Removing a link leaves its source clone intact. No force-reset or background updater is installed. To pin a release, inspect and check out its tag before setup. Do not alter an older release tag to update it.
+
+## Compatibility, permissions and maintenance
+
+The common skill format is vendor-neutral; native discovery, slash commands, UI metadata, execution and tools are host-specific. `agents/openai.yaml` is optional Codex UI metadata; other agents can ignore it. [PLATFORMS.md](docs/PLATFORMS.md) separates source-verified integration paths from actual tests. The setup script copies files; it does not grant missing capabilities or bypass account/admin controls. No universal execution or outcome guarantee is implied.
+
+Only the owner maintains upstream. Zero collaborators and disabled PRs/issues/discussions/wiki/projects/commit comments were verified at initial publication; [CONTRIBUTING.md](CONTRIBUTING.md) and CODEOWNERS describe policy, while GitHub settings enforce permissions. Public readers can clone/copy/fork without upstream write, merge or admin rights. Existing owner-authorized apps may act on the owner's behalf.
+
+No promised growth, rankings or statistical winner from sparse data. YouTube rules and account eligibility must be refreshed when used. Live releases, republication of private content, communications and paid actions require applicable explicit authority. This library creates no autonomous publisher or routine. See [security policy](SECURITY.md), [maintenance](docs/MAINTAINING.md), [adding skills](docs/ADDING_SKILLS.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [changelog](CHANGELOG.md).
