@@ -119,6 +119,26 @@ class SetupTests(unittest.TestCase):
             setup.destination('claude-code', 'project')
         self.assertEqual(setup.destination('portable', dest=str(self.dest)), self.dest)
 
+    def test_project_native_roots_cannot_redirect_writes(self):
+        project = self.base / 'project'
+        project.mkdir()
+        outside = self.base / 'outside'
+        outside.mkdir()
+        for host, relative in setup.HOSTS.items():
+            prefix, leaf = Path(relative).parts
+            discovery = project / prefix
+            discovery.symlink_to(outside, target_is_directory=True)
+            with self.subTest(host=host, ancestor='parent'), self.assertRaises(ValueError):
+                setup.destination(host, 'project', str(project))
+            discovery.unlink()
+            discovery.mkdir()
+            (discovery / leaf).symlink_to(outside, target_is_directory=True)
+            with self.subTest(host=host, ancestor='root'), self.assertRaises(ValueError):
+                setup.destination(host, 'project', str(project))
+            (discovery / leaf).unlink()
+            discovery.rmdir()
+        self.assertFalse(list(outside.iterdir()))
+
     def test_cli_unknown_and_unselected_skills_make_no_files(self):
         for args in (['install', '--platform', 'portable', '--dest', str(self.dest)],
                      ['install', '--platform', 'portable', '--dest', str(self.dest), '--skill', 'missing']):

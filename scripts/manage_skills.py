@@ -45,7 +45,12 @@ def destination(platform, scope='user', project=None, dest=None):
     if scope == 'user' and project is not None:
         raise ValueError('--project-dir requires --scope project.')
     base = Path(project).expanduser().resolve() if project else Path.home()
-    return base / HOSTS[platform]
+    target = base
+    for part in Path(HOSTS[platform]).parts:
+        target = target / part
+        if target.is_symlink():
+            raise ValueError('Native discovery path contains a symlink; inspect it and use --dest only for an explicitly chosen root: ' + str(target))
+    return target
 
 
 def hashes(directory):

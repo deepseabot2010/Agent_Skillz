@@ -10,7 +10,7 @@ Integration paths checked against primary documentation on 2026-11-26. Recheck h
 | Grok Bot | Host-managed saved skills | Host/account-specific | Ask for the saved skill by name |
 | Other agents | Host-specific | Host-specific | Name the skill and load its files explicitly |
 
-The setup script uses Python's home-directory lookup, copies complete selected folders and does not edit host settings, tool permissions, hooks, routines or accounts. An explicit `--dest` supports an administrator-approved custom discovery root. Use `--dry-run` first. Do not install the same skill into several overlapping discovery paths.
+The setup script uses Python's home-directory lookup, copies complete selected folders and does not edit host settings, tool permissions, hooks, routines or accounts. An explicit `--dest` supports an administrator-approved custom discovery root. Use `--dry-run` first. Native discovery paths containing symlinks are refused to prevent user/project installs from being redirected; inspect and choose an explicit `--dest` only when that alternate root is intended. Do not install the same skill into several overlapping discovery paths.
 
 ## Claude Code
 
