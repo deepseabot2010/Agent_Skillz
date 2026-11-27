@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Music & Sonic Identity"
+  short_description: "Develop original brand intros, outros, background beds and a"
+  default_prompt: "Use $brand-music-sonic-identity to complete the requested task using my supplied context and available tools."

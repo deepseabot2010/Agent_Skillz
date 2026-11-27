@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "mode": "style_only",
+  "source_sha256": null,
+  "source_duration_seconds": null,
+  "segments": [],
+  "quality_review": {
+    "reviewed": false,
+    "single_speaker": false,
+    "no_overlapping_speech": false,
+    "evidence": null
+  },
+  "consent": {
+    "speaker": null,
+    "scope": null,
+    "evidence": null,
+    "permission_to_upload": false
+  }
+}

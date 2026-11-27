@@ -16,4 +16,4 @@ Review the new commit/release, rerun validation/tests and use update only for un
 
 ## Libraries of multiple skills
 
-Read catalog.json rather than assuming one fixed slug. Select independent relevant skills, preserve each folder's relative resources and do not concatenate every SKILL.md into one instruction blob. Discovery loads descriptions first; load only chosen instructions/references when the user's task calls for them. Adding a catalog entry does not authorize installing it, writing to a service, or expanding paid/tool access.
+Read catalog.json rather than assuming one fixed slug. Use list --category <id> or list --search <words> to discover relevant skills, then select explicit IDs or an explicitly requested category; do not treat search matches as installation authority. Select independent relevant skills, preserve each folder's relative resources and do not concatenate every SKILL.md into one instruction blob. Discovery loads descriptions first; load only chosen instructions/references when the user's task calls for them. Adding a catalog entry does not authorize installing it, writing to a service, or expanding paid/tool access.

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "source": null,
+  "source_sha256": null,
+  "model_source": null,
+  "model_sha256": null,
+  "model_license_review": null,
+  "normalized_fps": null,
+  "normalized_cut_frames": [],
+  "background_treatment": null,
+  "soundtrack_preservation": null,
+  "preview_intervals": [],
+  "edge_findings": [],
+  "status": "planned"
+}

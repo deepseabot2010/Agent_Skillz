@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "source_sha256": null,
+  "delivery_spec": {},
+  "technical_report": null,
+  "coverage": {
+    "visual_intervals": [],
+    "audio_intervals": [],
+    "caption_intervals": [],
+    "unassessed": []
+  },
+  "findings": [],
+  "repairs": [],
+  "unresolved": [],
+  "status": "unassessed"
+}

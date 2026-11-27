@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Background Removal"
+  short_description: "Remove or replace backgrounds in recorded human video using"
+  default_prompt: "Use $video-background-removal to complete the requested task using my supplied context and available tools."

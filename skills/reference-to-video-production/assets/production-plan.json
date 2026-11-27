@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "goal": null,
+  "user_context": {},
+  "reference_evidence": [],
+  "style_principles": [],
+  "approved_assets": [],
+  "delivery_spec": {},
+  "scenes": [],
+  "soundtrack_plan": null,
+  "renderer": null,
+  "declared_inputs": [],
+  "quality_criteria": [],
+  "coverage_limits": [],
+  "release_authority": null
+}

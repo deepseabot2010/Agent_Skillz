@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Casting & Auditions"
+  short_description: "Analyze reference vocal delivery, select suitable voices and"
+  default_prompt: "Use $voice-casting-auditions to complete the requested task using my supplied context and available tools."

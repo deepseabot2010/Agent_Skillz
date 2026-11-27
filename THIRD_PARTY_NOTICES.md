@@ -1,3 +1,5 @@
 # Third-party notices
 
 The MIT license covers the maintainer's original reusable instructions, helper code and documentation here. No third-party skill collection, system validator, brand asset, voice, media, analytics export or account data is bundled. Linked documentation belongs to its respective authors and is not relicensed here. YouTube, GitHub, OpenAI, Codex and other product names identify their respective services; no affiliation or endorsement is implied. Users must supply rights-cleared assets and comply with their providers' terms.
+
+Optional video background-removal execution uses a separately acquired compatible Robust Video Matting ONNX model. The upstream project uses GPL-3.0; no upstream code or weights are bundled or relicensed by this repository. Review the upstream license/model provenance before redistribution. NumPy, ONNX Runtime, FFmpeg and any chosen renderer/provider retain their own licenses and terms. Our original adapter code is MIT. Remotion's own skills are linked upstream, not copied here.

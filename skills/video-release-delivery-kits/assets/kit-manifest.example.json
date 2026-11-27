@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "title": "Example lesson",
+  "version": "v1",
+  "files": [
+    {
+      "role": "video",
+      "source": "/path/to/reviewed-export.mp4",
+      "filename": "lesson.mp4",
+      "expected_sha256": null
+    }
+  ],
+  "metadata": {
+    "description": "Replace with reviewed copy."
+  },
+  "readiness": {
+    "status": "draft",
+    "notes": "Synthetic example; no media or approval bundled."
+  }
+}

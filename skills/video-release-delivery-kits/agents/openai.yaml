@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Release & Delivery Kits"
+  short_description: "Prepare versioned video handoff packages with media, caption"
+  default_prompt: "Use $video-release-delivery-kits to complete the requested task using my supplied context and available tools."

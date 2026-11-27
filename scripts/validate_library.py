@@ -20,6 +20,17 @@ def validate(root=ROOT):
     entries = catalog(root)
     folders = {p.name for p in (root / 'skills').iterdir() if p.is_dir()}
     require(set(entries) == folders, 'Catalog must match every skill directory exactly.')
+    data = json.loads((root / 'catalog.json').read_text())
+    categories = data.get('categories')
+    if categories is not None:
+        require(isinstance(categories, list) and categories, 'Categories must be a nonempty list.')
+        category_ids = [c['id'] for c in categories]
+        require(len(category_ids) == len(set(category_ids)), 'Duplicate category id.')
+        require(all(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', c) for c in category_ids), 'Invalid category id.')
+        require(all(i.get('category') in category_ids and isinstance(i.get('tags'), list) and all(isinstance(t, str) for t in i['tags']) for i in entries.values()), 'Skill categories/tags must be valid.')
+        require(set(category_ids) == {i['category'] for i in entries.values()}, 'Do not create empty categories.')
+        from build_indexes import generate
+        generate(root, check=True)
     readme = (root / 'README.md').read_text()
     for ident, item in entries.items():
         skill = root / item['path']

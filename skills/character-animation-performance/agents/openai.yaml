@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character Animation & Performance"
+  short_description: "Animate a supplied character with purposeful gestures, gaze,"
+  default_prompt: "Use $character-animation-performance to complete the requested task using my supplied context and available tools."

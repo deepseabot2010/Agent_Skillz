@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "goal": null,
+  "devices": [],
+  "route": [],
+  "application": null,
+  "speaker_channel_map": [],
+  "settings": {},
+  "test_recording": null,
+  "technical_findings": [],
+  "listening_coverage": [],
+  "sync_evidence": null,
+  "recording_authority": null
+}

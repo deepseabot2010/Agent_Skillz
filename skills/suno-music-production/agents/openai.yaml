@@ -1,0 +1,4 @@
+interface:
+  display_name: "Suno Music Production"
+  short_description: "Create and revise original music in Suno, prepare lyrics and"
+  default_prompt: "Use $suno-music-production to complete the requested task using my supplied context and available tools."

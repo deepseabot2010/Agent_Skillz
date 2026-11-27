@@ -2,17 +2,42 @@
 
 An owner-maintained library of reusable AI agent skills by [deepseabot2010](https://github.com/deepseabot2010). Skills use portable Markdown instructions and supporting files, with no fixed channel, company, audience, character, voice, production provider or agent vendor. Read, adapt and share under [MIT](LICENSE).
 
-The library supports many independently installable skills under `skills/<skill-id>/`. The catalog currently starts with:
+The library contains **11 independently installable skills**. Browse the [category folders](categories/README.md), search by topic, or choose individual skills. Categories scale without changing installed package paths.
 
-| Skill | Use it for | Requirements |
+| Browse by category | Skills |
+| --- | ---: |
+| [Video Production](categories/video-production/README.md) | 5 |
+| [Audio Production](categories/audio-production/README.md) | 3 |
+| [Recording](categories/recording/README.md) | 1 |
+| [Brand & Content](categories/brand-content/README.md) | 1 |
+| [Channel Growth](categories/channel-growth/README.md) | 1 |
+
+<details>
+<summary>View all 11 skills</summary>
+
+| Category | Skill | Use it for |
 | --- | --- | --- |
-| [YouTube Growth & Production](skills/youtube-growth-production/SKILL.md) | Channel strategy, audience research, truthful titles/hooks/thumbnails, production/accessibility review, release preparation and scoped analytics | Markdown-capable agent; web access for current research; optional Python helpers |
+| [Channel Growth](categories/channel-growth/README.md) | [YouTube Growth & Production](skills/youtube-growth-production/SKILL.md) | Research, plan, package and improve YouTube content with evidence and scoped analytics. |
+| [Video Production](categories/video-production/README.md) | [Video Quality & Accessibility Review](skills/video-quality-accessibility-review/SKILL.md) | Review exported videos for technical defects, visual and audio quality, captions and accessibility. Use for timestamped findings, bounded repairs and final delivery checks. |
+| [Video Production](categories/video-production/README.md) | [Reference-to-Video Production](skills/reference-to-video-production/SKILL.md) | Analyze reference videos and create original productions with comparable design language, pacing, typography, transitions and sound treatment. Use for reference-led briefs, edits and renders. |
+| [Brand & Content](categories/brand-content/README.md) | [Brand Content & Claims](skills/brand-content-claims/SKILL.md) | Write and design content from a supplied brand identity and evidence-backed capabilities. Use for brand messaging, scripts, visual rules and current-versus-planned feature claims. |
+| [Video Production](categories/video-production/README.md) | [Video Background Removal](skills/video-background-removal/SKILL.md) | Remove or replace backgrounds in recorded human video using a local matting workflow, preserving sources and reviewing moving edges. Use for interview cleanup and compositing, not face generation. |
+| [Recording](categories/recording/README.md) | [Recording Setup & Media Ingest](skills/recording-setup-media-ingest/SKILL.md) | Set up microphones and cameras, troubleshoot capture routes, check test recordings and ingest takes with verified copies. Use for recording preparation and media organization, not synthetic voice generation. |
+| [Audio Production](categories/audio-production/README.md) | [Suno Music Production](skills/suno-music-production/SKILL.md) | Create and revise original music in Suno, prepare lyrics and style prompts, manage versions and verify exports. Use for authorized Suno workflows, not automatic publication or guaranteed musical results. |
+| [Audio Production](categories/audio-production/README.md) | [Voice Casting & Auditions](skills/voice-casting-auditions/SKILL.md) | Analyze reference vocal delivery, select suitable voices and prepare reviewed auditions with speaker-specific consent and usage scope. Use for speaking voices, not music imitation or visual-only styling. |
+| [Video Production](categories/video-production/README.md) | [Character Animation & Performance](skills/character-animation-performance/SKILL.md) | Animate a supplied character with purposeful gestures, gaze, expressions and visual beats while preserving identity. Use for character performances and motion review, not automatic rig creation. |
+| [Audio Production](categories/audio-production/README.md) | [Brand Music & Sonic Identity](skills/brand-music-sonic-identity/SKILL.md) | Develop original brand intros, outros, background beds and audio signatures from supplied brand context. Use for sonic identity briefs and production recipes, not fixed brand music or album archives. |
+| [Video Production](categories/video-production/README.md) | [Video Release & Delivery Kits](skills/video-release-delivery-kits/SKILL.md) | Prepare versioned video handoff packages with media, captions, cover artwork, metadata, rights checks and release receipts. Use for delivery readiness and authorized release preparation, not implicit publishing. |
 
-[Machine-readable catalog](catalog.json) · [Platform setup details](docs/PLATFORMS.md) · [AI agent setup guide](docs/AGENT_SETUP.md) · [Add a skill](docs/ADDING_SKILLS.md)
+</details>
+
+[Machine-readable catalog](catalog.json) · [Platform setup](docs/PLATFORMS.md) · [AI agent setup guide](docs/AGENT_SETUP.md) · [Add a skill](docs/ADDING_SKILLS.md)
+
+Each skill stands alone. Some produce briefs using instructions/templates; media execution needs the declared editor, renderer, recording access or provider. Optional helpers and third-party runtime/model requirements are listed in the catalog and each skill. Installation copies files only; it does not install those dependencies, connect accounts or authorize paid work.
 
 ## For people: setup from start to finish
 
-1. Install Git and Python 3.10+ if you want the setup script/helpers. The Python code uses only the standard library. Your agent platform must already be installed and authenticated; this library does not create accounts or supply model access. Alternatively download/extract the source ZIP from [Releases](https://github.com/deepseabot2010/Agent_Skillz/releases) and manually copy the selected complete skill folder as described in the platform guide.
+1. Install Git and Python 3.10+ if you want the setup script/helpers. The setup/validation code uses only the standard library; optional media/inference helpers have the additional requirements declared per skill. Your agent platform must already be installed and authenticated; this library does not create accounts or supply model access. Alternatively download/extract the source ZIP from [Releases](https://github.com/deepseabot2010/Agent_Skillz/releases) and manually copy the selected complete skill folder as described in the platform guide.
 2. Clone into a new directory, inspect the instructions and scripts, and run the checks below. Windows users can substitute `py -3` for `python3` when that is their Python launcher.
 
 ```sh
@@ -21,6 +46,8 @@ cd Agent_Skillz
 python3 scripts/validate_library.py
 python3 -m unittest discover -s tests -v
 python3 scripts/manage_skills.py list
+python3 scripts/manage_skills.py list --category video-production
+python3 scripts/manage_skills.py list --search captions
 ```
 
 3. Choose your host and install only the skills you want. Commands run from the repository root. Each command copies the whole selected skill, its resources and license notices; it refuses an existing installation.
@@ -33,7 +60,7 @@ python3 scripts/manage_skills.py list
 | Grok Bot | Follow the [Grok Bot instructions](docs/PLATFORMS.md#grok-bot) with the complete skill folder | Ask the Bot to use the saved skill by name |
 | Other AI agents or custom runtimes | `python3 scripts/manage_skills.py install --platform portable --dest ./exports --skill youtube-growth-production` | Register the exported folder with the host, or explicitly load SKILL.md and relevant relative resources |
 
-Use `--dry-run` to preview paths without writing. For one project, add `--scope project --project-dir /path/to/project` to a native-host command. Repeat `--skill <id>` for several skills, or explicitly use `--all` for every skill currently in the catalog. Nothing is installed by merely cloning. Host paths, manual setup and compatibility limits are in [PLATFORMS.md](docs/PLATFORMS.md).
+Use `--dry-run` to preview paths without writing. For one project, add `--scope project --project-dir /path/to/project` to a native-host command. Repeat `--skill <id>` for several skills, use `--category <id>` for a category, or explicitly use `--all` for every skill currently in the catalog. For example, `python3 scripts/manage_skills.py install --platform claude-code --category video-production --dry-run` previews the video category. Install only what you need; a category selection is not a dependency bundle. Nothing is installed by merely cloning. Host paths, manual setup and compatibility limits are in [PLATFORMS.md](docs/PLATFORMS.md).
 
 4. Refresh/restart the host if needed, confirm that the selected skill appears, and run a draft-only smoke test:
 
@@ -79,9 +106,15 @@ python3 scripts/manage_skills.py update --platform claude-code --skill youtube-g
 python3 scripts/manage_skills.py uninstall --platform claude-code --skill youtube-growth-production
 ```
 
-Change the host flag to match your install. Portable exports must repeat their actual `--dest`; project installs must repeat their project scope/path. Updates and removal accept only unchanged managed copies. Local edits, extra files, unmanaged directories and symlinks are preserved and cause a refusal. Updates/removal move the previous copy to the reported backup folder outside the discovery root; inspect it before manual cleanup. A failed multi-skill operation reports an error; inspect receipts/destinations before retrying. Future catalog additions are not installed by an update unless selected.
+Change the host flag to match your install. Portable exports must repeat their actual `--dest`; project installs must repeat their project scope/path. Updates and removal accept only unchanged managed copies. Local edits, extra files, unmanaged directories and symlinks are preserved and cause a refusal. Updates/removal move the previous copy to the reported backup folder outside the discovery root; inspect it before manual cleanup. A failed multi-skill operation reports an error; inspect receipts/destinations before retrying. Updates do not install newly cataloged skills. If an expanded category/all selection includes a skill you have not installed, update the existing IDs explicitly and install additions deliberately.
 
 Earlier symlink/manual installs are unmanaged: inspect the destination, preserve custom edits, then unlink only a confirmed symlink or move the old folder out of discovery before installing a managed copy. Removing a link leaves its source clone intact. No force-reset or background updater is installed. To pin a release, inspect and check out its tag before setup. Do not alter an older release tag to update it.
+
+## Find the right skill
+
+Choose by task, not by agent vendor. Video production covers reference-led creation, character motion, background removal, quality review and delivery kits. Audio production covers Suno operations, voice auditions and sonic identity. Recording handles capture/ingest; Brand & Content handles identity/claims; Channel Growth handles YouTube planning/analytics. A tag can connect skills across categories without duplicating their packages.
+
+At larger catalog sizes, use category indexes for browsing and --search for topic words. Add categories only when actual skills need them. A skill has one primary category and several search tags. New categories never alter stable skill IDs or install paths. See [organization rules](docs/ADDING_SKILLS.md).
 
 ## Compatibility, permissions and maintenance
 

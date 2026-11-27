@@ -33,6 +33,23 @@ def catalog(root=ROOT):
     return result
 
 
+def select(available, ids=None, category=None, search=None):
+    if ids:
+        if any(ident not in available for ident in ids):
+            raise ValueError('Unknown skill; run list to see the catalog.')
+        items = [available[i] for i in dict.fromkeys(ids)]
+    else:
+        items = list(available.values())
+    if category:
+        if category not in {i.get('category') for i in available.values()}:
+            raise ValueError('Unknown or empty category; inspect catalog categories.')
+        items = [i for i in items if i.get('category') == category]
+    if search:
+        words = search.casefold().split()
+        items = [i for i in items if all(w in ' '.join([i['id'], i['title'], i['description'], *i.get('tags', [])]).casefold() for w in words)]
+    return items
+
+
 def destination(platform, scope='user', project=None, dest=None):
     if dest is not None:
         if project is not None:
@@ -135,21 +152,23 @@ def main():
     parser.add_argument('--dest', help='Explicit root containing selected skill folders; required for portable exports.')
     selected = parser.add_mutually_exclusive_group()
     selected.add_argument('--skill', action='append', help='Skill id; repeat to select several.')
+    selected.add_argument('--category', help='Select all current skills in one catalog category.')
+    parser.add_argument('--search', help='Filter list results by words in ids, titles, descriptions or tags.')
     selected.add_argument('--all', action='store_true', help='Explicitly select every currently cataloged skill.')
     parser.add_argument('--dry-run', action='store_true')
     args = parser.parse_args()
     try:
         available = catalog()
         if args.action == 'list':
-            print(json.dumps(list(available.values()), indent=2))
+            print(json.dumps(select(available, args.skill, args.category, args.search), indent=2))
             return
-        if not args.platform or not (args.skill or args.all):
-            raise ValueError('Choose --platform and --skill <id> (repeatable), or explicitly --all.')
-        ids = list(available) if args.all else list(dict.fromkeys(args.skill))
-        if any(ident not in available for ident in ids):
-            raise ValueError('Unknown skill; run list to see the catalog.')
+        if args.search:
+            raise ValueError('--search filters list only; use an explicit install selection.')
+        if not args.platform or not (args.skill or args.all or args.category):
+            raise ValueError('Choose --platform and --skill <id> (repeatable), --category <id> or explicitly --all.')
+        items = select(available, args.skill, args.category)
         dest = destination(args.platform, args.scope, args.project_dir, args.dest)
-        print(json.dumps(apply(args.action, [available[i] for i in ids], dest, dry_run=args.dry_run), indent=2))
+        print(json.dumps(apply(args.action, items, dest, dry_run=args.dry_run), indent=2))
     except (ValueError, OSError, KeyError, TypeError) as exc:
         parser.exit(2, str(exc) + '\n')
 

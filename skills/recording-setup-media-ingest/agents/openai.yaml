@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recording Setup & Media Ingest"
+  short_description: "Set up microphones and cameras, troubleshoot capture routes,"
+  default_prompt: "Use $recording-setup-media-ingest to complete the requested task using my supplied context and available tools."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference-to-Video Production"
+  short_description: "Analyze reference videos and create original productions wit"
+  default_prompt: "Use $reference-to-video-production to complete the requested task using my supplied context and available tools."

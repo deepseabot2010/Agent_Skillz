@@ -1,0 +1,9 @@
+# Suno production and evidence
+
+Develop an original concept, repeatable musical hook, lyrical arc and arrangement appropriate to the brief. Separate requested BPM/key/duration/voice from measured properties. Use distinct creative alternatives only when useful and within a stated batch budget. Avoid promises of virality or exact-duration generation.
+
+Before each provider write, bind account/workspace, action, source ID, lyric version, visible settings and budget. Verify the final form values after filling; a stale lyric field can produce an unrelated take. Observe the existing job to completion instead of submitting again because streaming began before readiness. For edits, distinguish candidates, arrangement preview, committed saved version and unchanged source. Do not rename or remove drafts merely to make a library look tidy.
+
+For exports, use the actual native download route and record resulting format/container, size, duration and hash. If making a local conversion, label it as a derivative; a WAV converted from compressed audio is not a native lossless master. Listen to opening, lyrical hook, changed passages and ending when possible. ASR can mishear singing or invent words over music; don't feed expected lyrics and call that independent verification. Keep review modalities/status separate in [candidate-log.json](../assets/candidate-log.json).
+
+Rights/commercial-use eligibility depend on current terms, creation-time plan and source material. [Suno ownership guidance](https://help.suno.com/en/articles/2416769) was checked 2026-11-26; recheck before release and preserve evidence of the actual creation terms. No subscription upgrades, credit purchases, public sharing or outreach are authorized by the skill itself. Browser interfaces and plan availability are volatile; use current primary help plus actual account controls, not hard-coded private navigation coordinates.

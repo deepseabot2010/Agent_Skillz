@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.1.0",
+  "version": "1.2.0",
   "skills": [
     {
       "id": "youtube-growth-production",
@@ -13,7 +13,236 @@
         "instructions": "Any agent able to read Markdown and supporting files",
         "helpers": "Python 3.10+ standard library",
         "research": "Current web access when platform facts matter"
+      },
+      "category": "channel-growth",
+      "tags": [
+        "youtube",
+        "analytics",
+        "strategy",
+        "thumbnails"
+      ]
+    },
+    {
+      "id": "video-quality-accessibility-review",
+      "title": "Video Quality & Accessibility Review",
+      "version": "1.0.0",
+      "description": "Review exported videos for technical defects, visual and audio quality, captions and accessibility. Use for timestamped findings, bounded repairs and final delivery checks.",
+      "path": "skills/video-quality-accessibility-review",
+      "license": "MIT",
+      "category": "video-production",
+      "tags": [
+        "review",
+        "captions",
+        "accessibility",
+        "qa"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls",
+        "helpers": "Python 3.10+ stdlib; review inspector additionally needs FFmpeg/ffprobe"
       }
+    },
+    {
+      "id": "reference-to-video-production",
+      "title": "Reference-to-Video Production",
+      "version": "1.0.0",
+      "description": "Analyze reference videos and create original productions with comparable design language, pacing, typography, transitions and sound treatment. Use for reference-led briefs, edits and renders.",
+      "path": "skills/reference-to-video-production",
+      "license": "MIT",
+      "category": "video-production",
+      "tags": [
+        "reference",
+        "editing",
+        "rendering",
+        "motion"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls"
+      }
+    },
+    {
+      "id": "brand-content-claims",
+      "title": "Brand Content & Claims",
+      "version": "1.0.0",
+      "description": "Write and design content from a supplied brand identity and evidence-backed capabilities. Use for brand messaging, scripts, visual rules and current-versus-planned feature claims.",
+      "path": "skills/brand-content-claims",
+      "license": "MIT",
+      "category": "brand-content",
+      "tags": [
+        "brand",
+        "copy",
+        "claims",
+        "messaging"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls"
+      }
+    },
+    {
+      "id": "video-background-removal",
+      "title": "Video Background Removal",
+      "version": "1.0.0",
+      "description": "Remove or replace backgrounds in recorded human video using a local matting workflow, preserving sources and reviewing moving edges. Use for interview cleanup and compositing, not face generation.",
+      "path": "skills/video-background-removal",
+      "license": "MIT",
+      "category": "video-production",
+      "tags": [
+        "matting",
+        "background",
+        "compositing",
+        "local"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls",
+        "helpers": "Python 3.10+, NumPy, ONNX Runtime, FFmpeg/ffprobe, user-supplied compatible RVM model (separate terms)"
+      }
+    },
+    {
+      "id": "recording-setup-media-ingest",
+      "title": "Recording Setup & Media Ingest",
+      "version": "1.0.0",
+      "description": "Set up microphones and cameras, troubleshoot capture routes, check test recordings and ingest takes with verified copies. Use for recording preparation and media organization, not synthetic voice generation.",
+      "path": "skills/recording-setup-media-ingest",
+      "license": "MIT",
+      "category": "recording",
+      "tags": [
+        "microphone",
+        "camera",
+        "ingest",
+        "audio"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls",
+        "helpers": "Python 3.10+ standard library"
+      }
+    },
+    {
+      "id": "suno-music-production",
+      "title": "Suno Music Production",
+      "version": "1.0.0",
+      "description": "Create and revise original music in Suno, prepare lyrics and style prompts, manage versions and verify exports. Use for authorized Suno workflows, not automatic publication or guaranteed musical results.",
+      "path": "skills/suno-music-production",
+      "license": "MIT",
+      "category": "audio-production",
+      "tags": [
+        "suno",
+        "music",
+        "lyrics",
+        "song"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls"
+      }
+    },
+    {
+      "id": "voice-casting-auditions",
+      "title": "Voice Casting & Auditions",
+      "version": "1.0.0",
+      "description": "Analyze reference vocal delivery, select suitable voices and prepare reviewed auditions with speaker-specific consent and usage scope. Use for speaking voices, not music imitation or visual-only styling.",
+      "path": "skills/voice-casting-auditions",
+      "license": "MIT",
+      "category": "audio-production",
+      "tags": [
+        "voice",
+        "audition",
+        "speech",
+        "consent"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls",
+        "helpers": "Python 3.10+ standard library"
+      }
+    },
+    {
+      "id": "character-animation-performance",
+      "title": "Character Animation & Performance",
+      "version": "1.0.0",
+      "description": "Animate a supplied character with purposeful gestures, gaze, expressions and visual beats while preserving identity. Use for character performances and motion review, not automatic rig creation.",
+      "path": "skills/character-animation-performance",
+      "license": "MIT",
+      "category": "video-production",
+      "tags": [
+        "character",
+        "rig",
+        "gesture",
+        "animation"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls"
+      }
+    },
+    {
+      "id": "brand-music-sonic-identity",
+      "title": "Brand Music & Sonic Identity",
+      "version": "1.0.0",
+      "description": "Develop original brand intros, outros, background beds and audio signatures from supplied brand context. Use for sonic identity briefs and production recipes, not fixed brand music or album archives.",
+      "path": "skills/brand-music-sonic-identity",
+      "license": "MIT",
+      "category": "audio-production",
+      "tags": [
+        "brand",
+        "music",
+        "intro",
+        "outro"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls"
+      }
+    },
+    {
+      "id": "video-release-delivery-kits",
+      "title": "Video Release & Delivery Kits",
+      "version": "1.0.0",
+      "description": "Prepare versioned video handoff packages with media, captions, cover artwork, metadata, rights checks and release receipts. Use for delivery readiness and authorized release preparation, not implicit publishing.",
+      "path": "skills/video-release-delivery-kits",
+      "license": "MIT",
+      "category": "video-production",
+      "tags": [
+        "delivery",
+        "release",
+        "metadata",
+        "captions"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and resources; user-supplied context",
+        "execution": "Use available host tools; no automatic account access or paid calls",
+        "helpers": "Python 3.10+ standard library"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "video-production",
+      "title": "Video Production",
+      "description": "Create, animate, review, composite and hand off video."
+    },
+    {
+      "id": "audio-production",
+      "title": "Audio Production",
+      "description": "Create music, choose voices and develop sonic identity."
+    },
+    {
+      "id": "recording",
+      "title": "Recording",
+      "description": "Prepare capture routes and preserve recorded takes."
+    },
+    {
+      "id": "brand-content",
+      "title": "Brand & Content",
+      "description": "Maintain truthful messaging and supplied identity."
+    },
+    {
+      "id": "channel-growth",
+      "title": "Channel Growth",
+      "description": "Plan, package and learn from channel performance."
     }
   ]
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Quality & Accessibility Review"
+  short_description: "Review exported videos for technical defects, visual and aud"
+  default_prompt: "Use $video-quality-accessibility-review to complete the requested task using my supplied context and available tools."

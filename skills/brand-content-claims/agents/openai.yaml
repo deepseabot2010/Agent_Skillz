@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brand Content & Claims"
+  short_description: "Write and design content from a supplied brand identity and"
+  default_prompt: "Use $brand-content-claims to complete the requested task using my supplied context and available tools."

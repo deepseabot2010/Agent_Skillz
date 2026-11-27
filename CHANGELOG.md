@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-11-26
+
+- Ten new portable video, audio, recording, brand and delivery skills; eleven total.
+- Five catalog-driven browsing categories with stable package paths and category/topic selection.
+- Local media inspection, verified ingest, sample-plan validation, delivery-kit packaging and user-model matting helpers.
+- No private brand context, media, credentials or third-party models/binaries included.
+
 ## 1.1.0 — 2026-11-26
 
 - Vendor-neutral README and complete setup guidance for people and AI agents.
