@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Search Visibility"
+  short_description: "AI crawler policy, llms.txt and honest AEO/GEO checks"
+  default_prompt: "Use $ai-search-visibility to review AI crawler access, answerability and entity consistency for this site and recommend a policy, using my supplied context and available tools."

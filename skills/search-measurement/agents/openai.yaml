@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search Measurement"
+  short_description: "Set up and read search analytics, read-only by default"
+  default_prompt: "Use $search-measurement to review my Search Console, analytics and consent setup and give owner-run steps plus a reporting plan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Site Links"
+  short_description: "Audit internal links, broken links and redirects"
+  default_prompt: "Use $site-links to audit internal linking, broken links and redirects from my supplied URLs or exports and produce a prioritized, authorization-aware change list."

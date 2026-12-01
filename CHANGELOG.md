@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 — 2026-12-01
+
+- New **SEO & Search Visibility** category with nine platform-neutral skills: SEO & AEO Audit (hub), Technical SEO, On-Page SEO, Structured Data, AI Search Visibility (AEO/GEO), Keyword & Content Strategy, Internal Linking & Link Hygiene, E-commerce SEO and Search Measurement; twenty total.
+- Instruction-only (no scripts); read-only by default with explicit authorization boundaries; volatile search-engine and platform facts are cited and date-stamped for recheck.
+- Adapted with attribution from MIT (SearchFit.ai) and Apache-2.0 (Anthropic marketing plugin) sources; full license texts ship inside each skill. Licensing docs updated to allow owner-approved, permissively licensed adaptations.
+- No private brand context, analytics, account IDs or credentials included.
+
 ## 1.2.0 — 2026-11-26
 
 - Ten new portable video, audio, recording, brand and delivery skills; eleven total.

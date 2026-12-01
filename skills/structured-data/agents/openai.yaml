@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured Data (JSON-LD)"
+  short_description: "Plan, draft and validate schema.org JSON-LD markup"
+  default_prompt: "Use $structured-data to audit this page's schema markup and draft JSON-LD using only facts visible on the page, with my supplied context and available tools."

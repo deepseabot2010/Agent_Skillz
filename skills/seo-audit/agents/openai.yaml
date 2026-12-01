@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO + AEO Audit"
+  short_description: "Evidence-based site SEO and AEO audit with fix plan"
+  default_prompt: "Use $seo-audit to run a read-only audit of my site with a scorecard, severity-ranked findings and a prioritized plan."

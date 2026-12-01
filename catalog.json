@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.2.0",
+  "version": "1.3.0",
   "skills": [
     {
       "id": "youtube-growth-production",
@@ -216,6 +216,189 @@
         "execution": "Use available host tools; no automatic account access or paid calls",
         "helpers": "Python 3.10+ standard library"
       }
+    },
+    {
+      "id": "seo-audit",
+      "title": "SEO & AEO Audit",
+      "version": "1.0.0",
+      "description": "Run an evidence-based, read-only SEO and answer-engine (AEO) audit of a website or codebase. Use for site health checks, \"why is organic traffic down\", pre-launch or post-migration reviews, scorecards, severity-ranked findings tables, prioritized fix plans with effort and owner, and re-verification after fixes.",
+      "path": "skills/seo-audit",
+      "license": "MIT AND Apache-2.0",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "audit",
+        "aeo",
+        "site-health",
+        "scorecard"
+      ]
+    },
+    {
+      "id": "technical-seo",
+      "title": "Technical SEO",
+      "version": "1.0.0",
+      "description": "Diagnose and plan fixes for crawlability, indexability and rendering, including robots.txt, meta robots and X-Robots-Tag, sitemaps, canonicals, redirects, status codes and soft 404s, duplicate and parameter URLs, pagination, hreflang, HTTPS, JavaScript rendering, Core Web Vitals and page speed, and site migrations. Use for \"pages not indexed\", crawl or speed problems, and URL-change planning.",
+      "path": "skills/technical-seo",
+      "license": "MIT AND Apache-2.0",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "technical-seo",
+        "crawlability",
+        "indexing",
+        "core-web-vitals",
+        "migrations"
+      ]
+    },
+    {
+      "id": "on-page-seo",
+      "title": "On-Page SEO",
+      "version": "1.0.0",
+      "description": "Audit and draft page-level SEO on any CMS or custom site - titles, meta descriptions (including platform auto-generated descriptions and PII leakage), headings, content quality and duplication, image alt text, Open Graph/Twitter cards, URL slugs, E-E-A-T signals. Use for single-page checks, quick SEO checks, and proposed-copy tables.",
+      "path": "skills/on-page-seo",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "on-page",
+        "meta-tags",
+        "content-quality",
+        "open-graph"
+      ]
+    },
+    {
+      "id": "structured-data",
+      "title": "Structured Data (Schema.org)",
+      "version": "1.0.0",
+      "description": "Plan, generate, audit and validate schema.org JSON-LD for any website - Organization/LocalBusiness/NGO, WebSite, BreadcrumbList, Article, Event, Product/Offer/AggregateRating, Person, VideoObject, FAQPage/HowTo status. Use for adding or fixing structured data, rich-result eligibility, validation errors, duplicate or conflicting theme/app markup, and per-platform injection.",
+      "path": "skills/structured-data",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "schema-org",
+        "json-ld",
+        "rich-results",
+        "structured-data"
+      ]
+    },
+    {
+      "id": "ai-search-visibility",
+      "title": "AI Search Visibility (AEO/GEO)",
+      "version": "1.0.0",
+      "description": "Improve and honestly measure how a site and brand appear in AI search and assistants (AEO/GEO) - AI crawler robots.txt decisions (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Google-Extended, Applebot-Extended, CCBot, Bingbot), llms.txt, answerable page structure, entity consistency, and measurement without fabricated AI answers.",
+      "path": "skills/ai-search-visibility",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "aeo",
+        "geo",
+        "ai-crawlers",
+        "robots-txt",
+        "llms-txt"
+      ]
+    },
+    {
+      "id": "keyword-content-strategy",
+      "title": "Keyword & Content Strategy",
+      "version": "1.0.0",
+      "description": "Plan organic content from keyword and topic research. Use for keyword research with or without paid tools, clustering keywords into topics mapped to pages, search intent, content gaps, peer/competitor content analysis, content roadmaps, content briefs, localization or translation planning, and refresh, merge or prune decisions. Research and planning only; never invents volumes or rankings.",
+      "path": "skills/keyword-content-strategy",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "keyword-research",
+        "content-strategy",
+        "content-briefs",
+        "localization"
+      ]
+    },
+    {
+      "id": "site-links",
+      "title": "Internal Linking & Link Hygiene",
+      "version": "1.0.0",
+      "description": "Audit and plan internal linking and link hygiene for any website. Use for site architecture, hubs and clusters, orphan pages, anchor text, crawl depth, navigation and breadcrumbs, link equity, finding broken internal or external links, redirect chains and redirect mapping, fixing links at the source, link-rot monitoring, and ethical external link or citation opportunity research. Read-only analysis; no outreach.",
+      "path": "skills/site-links",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "internal-linking",
+        "broken-links",
+        "redirects",
+        "link-building"
+      ]
+    },
+    {
+      "id": "ecommerce-seo",
+      "title": "E-commerce SEO",
+      "version": "1.0.0",
+      "description": "Platform-neutral SEO for online stores. Use for product and category or collection pages, variants, faceted or filtered navigation, canonicals, noindex and parameter handling, pagination, out-of-stock, discontinued and seasonal products (keep, redirect, 404 or 410), product structured data and merchant listings, product feeds, genuine reviews, image SEO, catalog internal linking, site search pages, temporarily closed stores, and platform-generated duplicate URLs, with notes for common store platforms.",
+      "path": "skills/ecommerce-seo",
+      "license": "MIT",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "ecommerce",
+        "product-pages",
+        "structured-data",
+        "merchant-feeds"
+      ]
+    },
+    {
+      "id": "search-measurement",
+      "title": "Search Measurement",
+      "version": "1.0.0",
+      "description": "Set up and read search measurement, covering Search Console and Bing Webmaster verification (DNS vs HTML tag), sitemap submission, URL inspection, analytics (GA4 or privacy-friendly), consent and Consent Mode, conversion and event definitions for search-driven goals, reporting cadence and change attribution. Use for \"set up tracking\", \"is organic working\", traffic-drop or reporting questions. Read-only by default.",
+      "path": "skills/search-measurement",
+      "license": "MIT AND Apache-2.0",
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and supporting files",
+        "research": "Current web access to verify volatile search-engine and platform facts; site access (public pages, or authorized admin/analytics read access) for audits"
+      },
+      "category": "seo",
+      "tags": [
+        "seo",
+        "search-console",
+        "analytics",
+        "consent-mode",
+        "reporting",
+        "bing-webmaster"
+      ]
     }
   ],
   "categories": [
@@ -243,6 +426,11 @@
       "id": "channel-growth",
       "title": "Channel Growth",
       "description": "Plan, package and learn from channel performance."
+    },
+    {
+      "id": "seo",
+      "title": "SEO & Search Visibility",
+      "description": "Audit, fix and measure how sites are found in search engines and AI assistants."
     }
   ]
 }

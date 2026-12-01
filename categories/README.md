@@ -9,6 +9,7 @@ Choose a category, or search the [catalog](../catalog.json) with the CLI. Each s
 | [Recording](recording/README.md) | 1 | Prepare capture routes and preserve recorded takes. |
 | [Brand & Content](brand-content/README.md) | 1 | Maintain truthful messaging and supplied identity. |
 | [Channel Growth](channel-growth/README.md) | 1 | Plan, package and learn from channel performance. |
+| [SEO & Search Visibility](seo/README.md) | 9 | Audit, fix and measure how sites are found in search engines and AI assistants. |
 
 ```sh
 python3 scripts/manage_skills.py list --search captions

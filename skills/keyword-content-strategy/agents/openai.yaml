@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keyword & Content Strategy"
+  short_description: "Plan keywords, topic clusters, briefs and content roadmaps"
+  default_prompt: "Use $keyword-content-strategy to research keywords, cluster them into pages, find content gaps and draft a roadmap and briefs from my supplied context and available tools."

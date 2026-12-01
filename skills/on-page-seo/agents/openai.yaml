@@ -1,0 +1,4 @@
+interface:
+  display_name: "On-Page SEO"
+  short_description: "Audit and draft titles, meta, headings, alt, social cards"
+  default_prompt: "Use $on-page-seo to check this page's on-page SEO and draft a sourced-vs-suggested proposal table using my supplied context and available tools."
