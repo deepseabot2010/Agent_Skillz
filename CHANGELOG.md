@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 — 2026-12-22
+
+- Add Rewrite for Compatibility, an instruction-only workflow for source-informed rewrites, deliberate corrections, compatibility contracts and evidence-backed acceptance.
+- Add Software Engineering category and include the new package in catalog, browsing and selective installation.
+- Preserve the supplied V2 four-file package byte-for-byte; host UI metadata remains optional.
+- Include scoped job/process ownership, resumption and verified closeout guidance.
+
 ## 1.3.0 — 2026-12-01
 
 - New **SEO & Search Visibility** category with nine platform-neutral skills: SEO & AEO Audit (hub), Technical SEO, On-Page SEO, Structured Data, AI Search Visibility (AEO/GEO), Keyword & Content Strategy, Internal Linking & Link Hygiene, E-commerce SEO and Search Measurement; twenty total.

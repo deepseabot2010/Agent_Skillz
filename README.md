@@ -2,7 +2,7 @@
 
 An owner-maintained library of reusable AI agent skills by [deepseabot2010](https://github.com/deepseabot2010). Skills use portable Markdown instructions and supporting files, with no fixed channel, company, audience, character, voice, production provider or agent vendor. Read, adapt and share under [MIT](LICENSE).
 
-The library contains **20 independently installable skills**. Browse the [category folders](categories/README.md), search by topic, or choose individual skills. Categories scale without changing installed package paths.
+The library contains **21 independently installable skills**. Browse the [category folders](categories/README.md), search by topic, or choose individual skills. Categories scale without changing installed package paths.
 
 | Browse by category | Skills |
 | --- | ---: |
@@ -12,9 +12,10 @@ The library contains **20 independently installable skills**. Browse the [catego
 | [Brand & Content](categories/brand-content/README.md) | 1 |
 | [Channel Growth](categories/channel-growth/README.md) | 1 |
 | [SEO & Search Visibility](categories/seo/README.md) | 9 |
+| [Software Engineering](categories/software-engineering/README.md) | 1 |
 
 <details>
-<summary>View all 20 skills</summary>
+<summary>View all 21 skills</summary>
 
 | Category | Skill | Use it for |
 | --- | --- | --- |
@@ -38,6 +39,7 @@ The library contains **20 independently installable skills**. Browse the [catego
 | [SEO & Search Visibility](categories/seo/README.md) | [Internal Linking & Link Hygiene](skills/site-links/SKILL.md) | Audit and plan internal linking and link hygiene for any website. Use for site architecture, hubs and clusters, orphan pages, anchor text, crawl depth, navigation and breadcrumbs, link equity, finding broken internal or external links, redirect chains and redirect mapping, fixing links at the source, link-rot monitoring, and ethical external link or citation opportunity research. Read-only analysis; no outreach. |
 | [SEO & Search Visibility](categories/seo/README.md) | [E-commerce SEO](skills/ecommerce-seo/SKILL.md) | Platform-neutral SEO for online stores. Use for product and category or collection pages, variants, faceted or filtered navigation, canonicals, noindex and parameter handling, pagination, out-of-stock, discontinued and seasonal products (keep, redirect, 404 or 410), product structured data and merchant listings, product feeds, genuine reviews, image SEO, catalog internal linking, site search pages, temporarily closed stores, and platform-generated duplicate URLs, with notes for common store platforms. |
 | [SEO & Search Visibility](categories/seo/README.md) | [Search Measurement](skills/search-measurement/SKILL.md) | Set up and read search measurement, covering Search Console and Bing Webmaster verification (DNS vs HTML tag), sitemap submission, URL inspection, analytics (GA4 or privacy-friendly), consent and Consent Mode, conversion and event definitions for search-driven goals, reporting cadence and change attribution. Use for "set up tracking", "is organic working", traffic-drop or reporting questions. Read-only by default. |
+| [Software Engineering](categories/software-engineering/README.md) | [Rewrite for Compatibility](skills/rewrite-for-compatibility/SKILL.md) | Rebuild, port, replace, or modernize an existing product or artifact while matching the features, behavior, appearance, or interfaces people rely on. Use for source-informed rewrites, drop-in replacements, fidelity work, and deliberate improvements that need regression checks. |
 
 </details>
 
@@ -122,7 +124,7 @@ Earlier symlink/manual installs are unmanaged: inspect the destination, preserve
 
 ## Find the right skill
 
-Choose by task, not by agent vendor. Video production covers reference-led creation, character motion, background removal, quality review and delivery kits. Audio production covers Suno operations, voice auditions and sonic identity. Recording handles capture/ingest; Brand & Content handles identity/claims; Channel Growth handles YouTube planning/analytics. A tag can connect skills across categories without duplicating their packages.
+Choose by task, not by agent vendor. Video production covers reference-led creation, character motion, background removal, quality review and delivery kits. Audio production covers Suno operations, voice auditions and sonic identity. Recording handles capture/ingest; Brand & Content handles identity/claims; Channel Growth handles YouTube planning/analytics. Software Engineering covers source-informed rewrites, fidelity and compatibility verification. A tag can connect skills across categories without duplicating their packages.
 
 At larger catalog sizes, use category indexes for browsing and --search for topic words. Add categories only when actual skills need them. A skill has one primary category and several search tags. New categories never alter stable skill IDs or install paths. See [organization rules](docs/ADDING_SKILLS.md).
 

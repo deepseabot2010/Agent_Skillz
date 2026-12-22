@@ -10,6 +10,7 @@ Choose a category, or search the [catalog](../catalog.json) with the CLI. Each s
 | [Brand & Content](brand-content/README.md) | 1 | Maintain truthful messaging and supplied identity. |
 | [Channel Growth](channel-growth/README.md) | 1 | Plan, package and learn from channel performance. |
 | [SEO & Search Visibility](seo/README.md) | 9 | Audit, fix and measure how sites are found in search engines and AI assistants. |
+| [Software Engineering](software-engineering/README.md) | 1 | Rewrite and modernize implementations or artifacts with measured compatibility and fidelity. |
 
 ```sh
 python3 scripts/manage_skills.py list --search captions

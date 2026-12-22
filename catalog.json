@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.3.0",
+  "version": "1.4.0",
   "skills": [
     {
       "id": "youtube-growth-production",
@@ -399,6 +399,27 @@
         "reporting",
         "bing-webmaster"
       ]
+    },
+    {
+      "id": "rewrite-for-compatibility",
+      "title": "Rewrite for Compatibility",
+      "version": "1.0.0",
+      "description": "Rebuild, port, replace, or modernize an existing product or artifact while matching the features, behavior, appearance, or interfaces people rely on. Use for source-informed rewrites, drop-in replacements, fidelity work, and deliberate improvements that need regression checks.",
+      "path": "skills/rewrite-for-compatibility",
+      "license": "MIT",
+      "category": "software-engineering",
+      "tags": [
+        "rewrite",
+        "compatibility",
+        "porting",
+        "modernization",
+        "regression",
+        "fidelity"
+      ],
+      "requirements": {
+        "instructions": "Any agent able to read Markdown and relevant references",
+        "execution": "Appropriate project tools and authorized reference access; no bundled executable or mandatory vendor service"
+      }
     }
   ],
   "categories": [
@@ -431,6 +452,11 @@
       "id": "seo",
       "title": "SEO & Search Visibility",
       "description": "Audit, fix and measure how sites are found in search engines and AI assistants."
+    },
+    {
+      "id": "software-engineering",
+      "title": "Software Engineering",
+      "description": "Rewrite and modernize implementations or artifacts with measured compatibility and fidelity."
     }
   ]
 }

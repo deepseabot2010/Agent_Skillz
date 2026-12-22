@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rewrite for Compatibility"
+  short_description: "Rebuild existing work with verified fidelity and improvements"
+  default_prompt: "Use $rewrite-for-compatibility to rebuild this with the requested fidelity and verify the finished result."
